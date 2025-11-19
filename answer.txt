@@ -1,0 +1,8 @@
+1. What is the difference between GET and POST methods?
+GET sends data through the URL and is mainly used to request information from the server. It is less secure because the data is visible in the browser. POST sends data inside the request body, so it is not shown in the URL. It is used for forms and actions where we need more security or larger amounts of data.
+
+2. Why do we use templates in Flask instead of pure HTML strings?
+Templates let us separate the Python logic from the HTML layout. This makes the code cleaner, easier to maintain, and more readable. With templates, we can also reuse parts of the page and insert dynamic data without writing long HTML strings directly in Python.
+
+3. How could this application be extended into a real web service?
+We could store the submitted form data in a database instead of showing it on the screen. We could also add user authentication, validation, and more pages. Later, we could create an API, add email notifications, or build an admin panel to manage the messages.
